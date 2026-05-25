@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+.casa{
+    display: grid; /*ativa o display grid*/
+    grid-template-columns: 1fr 2fr;
+    height: 100vh;
+    grid-template-areas: 
+    "banheiro dormitorio"
+    "cozinha lavanderia"
+    "sala embranco"
+    ;
+    
+
+}
+
+.banheiro{
+    grid-area: banheiro;
+    background-color: rgb(40, 197, 197);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dormitorio{
+    grid-area: dormitorio;
+    background-color: rgb(50, 107, 107);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.cozinha{
+    grid-area: cozinha;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lavanderia{
+    grid-area: lavanderia;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;text-align: center;
+}
+
+.sala{
+    grid-area: sala;
+    background-color: rgb(31, 117, 117);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
